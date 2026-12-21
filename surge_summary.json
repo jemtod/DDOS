@@ -1,0 +1,25 @@
+{
+  "durasi_s": 60.31,
+  "total_request": 1010,
+  "rps_rata": 16.7,
+  "sukses": 788,
+  "error": 194,
+  "success_rate_pct": 78.02,
+  "latency_ms": {
+    "avg": 19446.6,
+    "p50": 15119.2,
+    "p90": 42619.7,
+    "p95": 50935.1,
+    "p99": 55611.5,
+    "max": 60119.0
+  },
+  "status_codes": {
+    "200": 788,
+    "503": 5,
+    "500": 23
+  },
+  "error_types": {
+    "TimeoutError": 194
+  },
+  "data_mib": 65.2
+}
